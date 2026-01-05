@@ -780,7 +780,7 @@ def show_projects():
         </p>
         """, unsafe_allow_html=True)
     with col2:
-        st.link_button("View on GitHub", "https://github.com/sanjanaramgarhia/California-House-Price-Prediction-using-Machine-Learning")
+        st.link_button("View on GitHub", "https://github.com/sanjanaramgarhia/Advanced_house_price_prediction_app")
     with col3:
         st.link_button("🚀 View Live", "https://advancedhousepricepredictionapp-kudjntvmqcds6fpztfx6x8.streamlit.app/")
     
