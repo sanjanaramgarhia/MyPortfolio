@@ -832,33 +832,49 @@ def show_projects():
     with col3:
         st.link_button("🚀 View Live", "https://marketbasketanalysis-ygugbbbmmxwzr9g4reoc7c.streamlit.app/")
     
-    # Project 4 - Property & PG Recommendation Platform
+    # Project – Internal RAG-Based Company Chatbot
     st.markdown("""
     <div class="project-card">
-        <h3 style="color: #ffffff; margin-bottom: 1rem;">🏢 AI-Powered Property & PG Recommendation Platform</h3>
+        <h3 style="color: #ffffff; margin-bottom: 1rem;">🤖 Internal RAG-Based Company Chatbot</h3>
         <p style="color: #b8b8b8; line-height: 1.6;">
-            Currently building an AI-first Django-based platform to help students and working professionals discover PGs and rental 
-            properties in Mohali. Implementing machine learning models and neural networks for personalized property recommendations.
-            Integrating a RAG-based chatbot and scalable REST APIs for intelligent search and future deployment.
+            Designed and implemented an end-to-end Retrieval-Augmented Generation (RAG) pipeline to build a personalized
+            chatbot for internal organizational data. The system ingests structured company training information such as
+            course names, duration, fees, and trainer details, processes the data through cleaning and chunking, and converts
+            it into vector embeddings for efficient semantic search.
         </p>
-        <div style="color: #ff6b9d; font-weight: 600; margin-top: 1rem;">
-            In Progress
-        </div>
+        <p style="color: #b8b8b8; line-height: 1.6;">
+            During query time, user questions are embedded and matched against the vector database to retrieve the most
+            relevant context, which is then injected into a large language model prompt to generate accurate, context-aware
+            responses. This approach ensures that the chatbot answers strictly based on company data while remaining
+            scalable, maintainable, and suitable for internal knowledge access.
+        </p>
     </div>
     """, unsafe_allow_html=True)
     
     col1, col2, col3 = st.columns([2, 1, 1])
+    
     with col1:
         st.markdown("""
         <p style="color: #ffffff; font-size: 1rem; font-weight: 500;">
-            <strong style="color: #ff6b9d; font-weight: 700;">Tech Stack:</strong> 
-            <span style="color: #ffffff;">Django, ML Models, Neural Networks, RAG Chatbot, REST APIs</span>
+            <strong style="color: #ff6b9d; font-weight: 700;">Tech Stack:</strong>
+            <span style="color: #ffffff;">
+                Python, RAG Pipeline, FastAPI, Streamlit, Vector Database, Embeddings, LLMs
+            </span>
         </p>
         """, unsafe_allow_html=True)
+    
     with col2:
-        st.write("🚧 Coming Soon")
+        st.link_button(
+            "View on GitHub",
+            "https://github.com/sanjanaramgarhia/RAG-Application"
+        )
+    
     with col3:
-        st.button("🚀 In Development", disabled=True)
+        st.link_button(
+            "🚀 View Live",
+            "https://rag-application-a7qxar75zjwjjfuccvsehq.streamlit.app/"
+        )
+
     
     
 def show_contact():
