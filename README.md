@@ -2,6 +2,8 @@
 
 A modern, responsive portfolio website built with Streamlit, featuring a dark theme with gradient backgrounds matching professional AI/ML portfolio designs.
 
+https://8ygyqvjr4vldfiusappguzx.streamlit.app/
+
 ## Features
 
 - 🎨 **Modern Dark Theme** - Beautiful gradient backgrounds with pink/purple accents
